@@ -142,13 +142,13 @@ cd trello-api-testing
 
 ***2. Manual API Testing (Postman)***
 - Import `postman/Trello_API_Collection.json`
-- Import `postman/Trello_API_Local.postman_environment.json`
+- Create a local Postman environment and set your API Key/Token variables
 - Ensure API Key/Token variables are set in the environment
 - Run requests manually or using Collection Runner
 
 ***3. Run Postman tests using Newman***
 ```
-newman run postman/Trello_API_Collection.json -e postman/Trello_API_Local.postman_environment.json
+newman run postman/Trello_API_Collection.json -e <YOUR_LOCAL_ENV_FILE>.json
 ```
 
 ***4. Run automated API tests***
