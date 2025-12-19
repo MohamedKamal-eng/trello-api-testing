@@ -1,0 +1,70 @@
+# =========================
+# Maven / Java
+# =========================
+target/
+*.class
+
+# Maven Wrapper (keep jar tracked)
+!.mvn/wrapper/maven-wrapper.jar
+
+# =========================
+# Allure (generated files)
+# =========================
+allure-results/
+allure-report/
+test_outputs/
+test-output/
+**/allure-results/
+**/allure-report/
+**/allure_results/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# IntelliJ IDEA
+# =========================
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# =========================
+# Eclipse
+# =========================
+.apt_generated/
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+
+
+reports/
+# Postman environments (contain secrets)
+postman/*environment*.json
+postman/*postman_environment*.json
+
+# =========================
+# NetBeans
+# =========================
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+build/
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
