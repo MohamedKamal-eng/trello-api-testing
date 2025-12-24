@@ -185,3 +185,6 @@ To generate and view the Allure report:
 **Mohamed Kamal**  
 Software Test Engineer | API Testing | Manual & Automation | RestAssured | Java | TestNG | Postman | Newman | Allure
 
+**Ahmed Tawfik**  
+Software Test Engineer | API Testing | Manual & Automation | RestAssured | Java | TestNG | Postman | Newman | Allure
+
